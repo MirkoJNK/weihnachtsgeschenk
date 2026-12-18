@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141d16">
+<meta name="description" content="Ein Weihnachtsgeschenk von Mirko.">
+<title>Der letzte Stern · Für Mama und Papa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage" id="stage" data-state="closed">
+  <div class="room" aria-hidden="true"></div>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"></div>
+
+  <section class="opening" aria-labelledby="title">
+    <header class="intro">
+      <p class="kicker">Heiligabend</p>
+      <h1 id="title">Frohe Weihnachten,<br><em>Mama und Papa!</em></h1>
+      <p class="note">Ihr habt gesagt, ich soll euch nichts kaufen.<br>Vom Selbermachen war allerdings nie die Rede.</p>
+    </header>
+    <button class="gift-button" id="gift" type="button" aria-label="Geschenk öffnen" aria-controls="cinema">
+      <svg class="gift" viewBox="0 0 380 325" aria-hidden="true">
+      <defs>
+        <linearGradient id="front" x1="0" y1="0" x2="70%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#a3564d"/><stop offset=".48" stop-color="#782f36"/><stop offset="1" stop-color="#3e1825"/></linearGradient>
+        <linearGradient id="side" x1="0" y1="0" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#6a3037"/><stop offset="1" stop-color="#301621"/></linearGradient>
+        <linearGradient id="top" x1="0" y1="0" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#bf7865"/><stop offset=".56" stop-color="#9a4a49"/><stop offset="1" stop-color="#63303a"/></linearGradient>
+        <linearGradient id="ribbon"><stop stop-color="#775036"/><stop offset=".23" stop-color="#bb8e57"/><stop offset=".49" stop-color="#f3d49d"/><stop offset=".7" stop-color="#d4a46b"/><stop offset="1" stop-color="#875b3d"/></linearGradient>
+        <linearGradient id="bowGold" x1="0" y1="100%" x2="90%" y2="22%" gradientUnits="objectBoundingBox"><stop stop-color="#81573b"/><stop offset=".3" stop-color="#b28250"/><stop offset=".53" stop-color="#f2d6a8"/><stop offset=".73" stop-color="#c79660"/><stop offset="1" stop-color="#7c543a"/></linearGradient>
+        <radialGradient id="goldLight"><stop stop-color="#fff5d1"/><stop offset=".27" stop-color="#ffdb92" stop-opacity=".86"/><stop offset="1" stop-color="#e89c47" stop-opacity="0"/></radialGradient>
+        <radialGradient id="boxshade"><stop stop-color="#120e0c" stop-opacity=".88"/><stop offset="1" stop-color="#120e0c" stop-opacity="0"/></radialGradient>
+        <pattern id="paper" width="30" height="29" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+          <path d="M7 17q4-6 7-9m-5 7 0-4m2 1 5-1m-9 7 5-1m8 5q2-4 5-6m-3 3v-3m-1 5h4" fill="none" stroke="#e9b584" stroke-opacity=".64" stroke-width=".8"/>
+          <circle cx="4" cy="6" r=".7" fill="#f3d3a4"/><circle cx="18" cy="16" r=".7" fill="#f3d3a4"/><circle cx="27" cy="6" r=".52" fill="#f3d3a4"/>
+        </pattern>
+        <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence baseFrequency=".65" numOctaves="3" seed="17" stitchTiles="stitch" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".17"/></feComponentTransfer><feBlend in2="SourceGraphic" mode="soft-light"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+      </defs>
+      <ellipse cx="192" cy="280" rx="142" ry="28" fill="url(#boxshade)"/>
+      <g class="box-base">
+        <path d="M83 150 229 158 292 127 146 119Z" fill="#592e2c" stroke="#845446" stroke-width="2"/>
+        <path class="interior" d="M95 150 227 156 281 129 146 124Z" fill="#ffcc7a"/>
+        <path d="M83 151 229 159 229 270 84 259Z" fill="url(#front)" filter="url(#grain)"/>
+        <path d="M229 159 292 127 292 235 229 270Z" fill="url(#side)" filter="url(#grain)"/>
+        <path d="M83 151 229 159 229 270 84 259Z" fill="url(#paper)" opacity=".60"/>
+        <path d="M229 159 292 127 292 235 229 270Z" fill="url(#paper)" opacity=".35"/>
+        <path d="m88 254 138 11m6-1 55-31m-58-70v103" stroke="#d48463" stroke-opacity=".5" fill="none"/>
+        <path d="m285 224-29 25 31-16z" fill="#cb825a" opacity=".29"/>
+        <path class="body-ribbon" d="M149 154 174 156 174 266 149 264Z" fill="url(#ribbon)" opacity=".94"/>
+      </g>
+      <ellipse class="leak" cx="186" cy="143" rx="150" ry="122" fill="url(#goldLight)"/>
+      <g class="lid">
+        <path d="M76 130 226 141 301 108 148 98Z" fill="url(#top)" filter="url(#grain)"/>
+        <path d="M76 130 226 141 226 166 76 155Z" fill="url(#front)" filter="url(#grain)"/>
+        <path d="M226 141 301 108 301 131 226 166Z" fill="url(#side)"/>
+        <path d="M76 130 226 141 301 108 148 98ZM76 130 226 141 226 166 76 155Z" fill="url(#paper)" opacity=".66"/>
+        <path d="M77 130 226 141 300 108m-73 34v22M78 154l146 10" fill="none" stroke="#eea581" stroke-opacity=".6" stroke-width="1.2"/>
+        <path class="lid-ribbon" d="M147 135 213 102 239 104 174 137 174 162 147 160Z" fill="url(#ribbon)"/>
+      </g>
+      <g class="tails" fill="url(#bowGold)" stroke="#f3c88f" stroke-opacity=".4" stroke-width=".65">
+        <path d="M178 115c-18 11-19 21-22 31-3 14-14 22-29 31l9-2-2 15c17-9 34-23 37-41 2-13 5-19 17-26z"/>
+        <path d="M185 117c18 6 26 13 39 23 16 13 29 11 46 11l-8-7 10-7c-18 3-29-1-39-10-13-10-28-16-45-17z"/>
+      </g>
+      <g class="bow" fill="url(#bowGold)" stroke="#f6d4a5" stroke-opacity=".62" stroke-width="1">
+        <path class="loop-left" d="M186 114c-12-15-24-35-48-44-15-6-27-5-30 6-5 18 23 38 59 43 8 1 13 1 19-5Zm-17-4c-19-2-41-10-47-23-2-5 0-7 6-6 13 2 26 12 41 29Z" fill-rule="evenodd"/>
+        <path class="loop-right" d="M177 115c8-18 24-36 45-44 17-7 31-5 33 6 4 17-25 36-59 43-8 1-14 0-19-5Zm17-5c19-3 42-13 48-24 2-6-1-7-6-6-15 4-29 15-42 30Z" fill-rule="evenodd"/>
+        <path class="knot" d="M171 110c4-5 17-8 24 0l1 10c-7 5-18 4-24 0z"/>
+      </g>
+      </svg>
+    </button>
+    <div class="actions">
+      <button class="primary" id="open" type="button" aria-controls="cinema">Geschenk öffnen</button>
+      <p class="signature">Euer Mirko</p>
+    </div>
+  </section>
+
+  <section class="cinema" id="cinema" aria-label="Der letzte Stern" hidden>
+    <figure class="screen" id="screen">
+      <video id="film" playsinline webkit-playsinline preload="metadata" tabindex="0" aria-label="Der letzte Stern" hidden></video>
+      <div class="still" id="still">
+        <img src="assets/film-poster.webp" width="720" height="1280" alt="Mirko und Moy halten einen goldenen Stern in ihren Händen.">
+        <div class="caption" id="caption" hidden>
+          <h2>Der letzte Stern</h2>
+          <button class="primary" type="button" id="film-start">
+            <svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M1 1 13 8 1 15Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>
+            Film abspielen
+          </button>
+        </div>
+      </div>
+      <!-- Coordinates on the 720 × 1280 poster, including the folds of the brass star. -->
+      <svg id="star" class="match" viewBox="0 0 720 1280" aria-hidden="true">
+        <defs>
+          <radialGradient id="halo"><stop stop-color="#ffe697" stop-opacity=".95"/><stop offset=".38" stop-color="#ffba48" stop-opacity=".38"/><stop offset="1" stop-color="#e98323" stop-opacity="0"/></radialGradient>
+          <radialGradient id="core"><stop stop-color="#fffbd4"/><stop offset=".64" stop-color="#ffd768" stop-opacity=".36"/><stop offset="1" stop-color="#fdad27" stop-opacity="0"/></radialGradient>
+          <linearGradient id="brass" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff5b0"/><stop offset=".45" stop-color="#ffc447"/><stop offset="1" stop-color="#c17a21"/></linearGradient>
+        </defs>
+        <g class="glow"><circle cx="364" cy="730" r="196" fill="url(#halo)"/></g>
+        <g stroke="#ffe18a" stroke-width="1.1" stroke-linejoin="round">
+          <path fill="url(#brass)" d="M362 645 384 702 441 706 399 741 412 791 365 769 315 795 328 744 283 707 342 702Z"/>
+          <path fill="#fff6ba" d="M362 645 365 730 342 702ZM365 730 384 702 441 706ZM365 730 399 741 412 791ZM365 730 365 769 315 795ZM365 730 328 744 283 707Z"/>
+          <path d="M362 645 365 730 441 706M412 791 365 730 315 795M283 707 365 730" fill="none" stroke="#fffad4" stroke-width="2"/>
+        </g>
+        <circle cx="364" cy="730" r="93" fill="url(#core)"/>
+      </svg>
+    </figure>
+    <button class="small" id="leave" type="button" hidden>Zurück zum Geschenk</button>
+  </section>
+
+  <section class="after" id="after" aria-label="Ein Brief von Mirko" hidden>
+    <button class="mail" id="envelope" type="button" aria-controls="letter" disabled>
+      <svg viewBox="0 0 320 210" aria-hidden="true">
+        <defs>
+          <linearGradient id="vellum" x2=".2" y2="1"><stop stop-color="#fff3ce"/><stop offset="1" stop-color="#cfaa78"/></linearGradient>
+          <linearGradient id="flap" x2=".5" y2="1"><stop stop-color="#fff9dc"/><stop offset=".6" stop-color="#f5e6c2"/><stop offset="1" stop-color="#e6c692"/></linearGradient>
+          <radialGradient id="wax" cx=".35" cy=".22" r=".83"><stop stop-color="#d86947"/><stop offset=".5" stop-color="#a63c30"/><stop offset="1" stop-color="#591d20"/></radialGradient>
+          <filter id="fiber"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" seed="5"/><feColorMatrix type="saturate" values="0"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+        </defs>
+        <ellipse cx="159" cy="159" rx="159" ry="45" fill="url(#boxshade)"/>
+        <g transform="rotate(-7,160,117)" stroke-linejoin="round">
+          <path d="M27 58 289 58 304 192 15 192Z" fill="#250f07" opacity=".69"/>
+          <path d="M27 54 289 54 303 184 17 184Z" fill="url(#vellum)" stroke="#a37a4e"/>
+          <path d="M27 55 160 137 289 55" fill="#985f39" opacity=".34"/>
+          <path d="M17 184 142 106Q160 97 178 106L303 184Z" fill="url(#flap)" stroke="#b38c59"/>
+          <g class="flap">
+            <path d="M27 56 289 56 168 139Q157 143 149 138Z" fill="#59361c" opacity=".34"/>
+            <path d="M27 54 289 54 168 131Q158 138 149 131Z" fill="url(#flap)" stroke="#c6a06c"/>
+            <path d="M40 57 150 125Q159 132 168 125L277 57" fill="none" stroke="#fcf4d6"/>
+          </g>
+          <path d="M27 54 289 54 303 184 17 184Z" opacity=".12" filter="url(#fiber)"/>
+          <g class="seal" transform="translate(159 124)">
+            <ellipse cy="5" rx="27" ry="25" fill="#542910" opacity=".51"/>
+            <path d="M-26 0C-27-12-16-26-7-25Q0-29 9-25C21-23 29-10 26 4Q28 14 15 21Q5 29-5 25C-19 26-29 13-26 0Z" fill="url(#wax)" stroke="#66271c"/>
+            <circle r="20" fill="#762820" stroke="#d48a56" stroke-width="1.6"/>
+            <circle r="18" fill="url(#wax)" stroke="#7e291b"/>
+            <path fill="url(#bowGold)" stroke="#f5c97a" d="M0-14 4-4 15-4 6 3 9 13 0 7-9 13-6 3-15-4-4-4Z"/>
+          </g>
+        </g>
+      </svg>
+      <span class="primary">Noch etwas für euch</span>
+    </button>
+  </section>
+
+  <section class="ending" id="ending" hidden>
+    <article class="letter" id="letter" aria-labelledby="salute">
+      <h2 id="salute" tabindex="-1">Mama, Papa,</h2>
+      <p>wenn ihr gerade ein bisschen grinst, ist mein Geschenk angekommen.</p>
+      <p>Macht euch einen richtig schönen Heiligabend. <span>Ich hab euch lieb.</span></p>
+      <p class="signoff">Euer Mirko</p>
+    </article>
+  </section>
+  <div class="secondary" id="secondary" hidden>
+    <button class="small" id="replay" type="button">Film noch einmal ansehen</button>
+    <button class="small" id="back" type="button">Zurück zum Geschenk</button>
+  </div>
+</main>
+<script src="film.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
